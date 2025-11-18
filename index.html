@@ -1,0 +1,72 @@
+,<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js">
+
+     </script>
+     <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Student Grade Calculator</title>
+
+    <style>
+        body{ background-color: #a78fa6;
+    
+        }
+
+    .bg{
+    background-color: rgb(238, 220, 241);
+    width: fit-content;
+    padding: 30px;
+    border: 5px dashed #b05fc1;
+    box-shadow: 2px 2px 15px rgb(0,0,0, 1.2);
+    margin: 160px;
+
+    }
+
+
+    </style>
+</head>
+<body>
+    <center>
+    <div class="bg">
+    <h1>Student Grade Calculator</h1>
+    <label style="color: #b05fc1;">First Name:</label><br><br>
+    <input type="text" id="first_name" placeholder="Enter your First Name..."><br>
+
+    <label style="color: #b05fc1;">Last Name:</label><br><br>
+<input type="text" id="last_name" placeholder="Enter your last name..."><br>
+
+  <label style="color: #b05fc1;">English:</label><br><br>
+<input type="number" id="eng" placeholder="Enter your grade..."><br>
+
+  <label style="color: #b05fc1;">Science:</label><br><br>
+<input type="number" id="sci" placeholder="Enter your grade..."><br>
+
+  <label style="color: #b05fc1;">ICT:</label><br><br>
+<input type="number" id="ict" placeholder="Enter your grade..."><br>
+
+  <label style="color: #b05fc1;">Math:</label><br><br>
+<input type="number" id="mat" placeholder="Enter your grade..."><br>
+
+  <label style="color: #b05fc1;">Filipino:</label><br><br>
+<input type="number" id="fil" placeholder="Enter your grade..."><br>
+
+  <label style="color: #b05fc1;">PE:</label><br><br>
+<input type="number" id="pe" placeholder="Enter your grade..."><br><br>
+
+<button type="submit" py-click="gen_w_ave">Calculate GWA</button><br>
+<label style="color: #b05fc1;">Your GWA:</label><br><br>
+
+<div id="student_info"></div>
+<div id="summary"></div>
+<div id="output"></div>
+
+</div>
+</center>
+
+
+    
+</body>
+</html>
